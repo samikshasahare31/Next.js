@@ -1,8 +1,22 @@
-const SingleProfilePost = async (props) => {
-    const user = await props.params;
+"use client";
+
+const SingleProfilePost =  (props) => {
+    const user =  props.params;
     console.log(user);
 
-    return <h1>user : {user.username},PostId:{user.postId}{" "}</h1>
+    return (
+    <h1>user : {user.username},PostId:{user.postId}</h1>
+    );
 };
 export default SingleProfilePost;
+
+//server component
+// const SingleProfilePost = async (props) => {
+//     const user = await props.params;
+//     console.log(user);
+
+//     return 
+//     <h1>user : {user.username},PostId:{user.postId}{" "}</h1>
+// };
+// export default SingleProfilePost;
 
