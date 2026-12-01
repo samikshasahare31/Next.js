@@ -1,11 +1,15 @@
+//client compoment 
+
 "use client";
 
-const SingleProfilePost =  (props) => {
-    const user =  props.params;
+import { use } from "react";
+
+const SingleProfilePost = (props) => {
+    const user = use(props.params);
     console.log(user);
 
     return (
-    <h1>user : {user.username},PostId:{user.postId}</h1>
+        <h1>user : {user.username},PostId:{user.postId}</h1>
     );
 };
 export default SingleProfilePost;
