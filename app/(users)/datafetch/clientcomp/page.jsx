@@ -36,10 +36,9 @@ const DataFetchServer = () => {
             setUserInfo(userInfo);
         };
         revealUserGender()
-    }, [])
+    }, [userName])
 
 
-    if (!userInfo.gender) return null;
 
     const isMale = userInfo.gender === "male";
     const confidencePercentage = userInfo.probability * 100;
