@@ -6,7 +6,8 @@ const RandomJokes = () => {
     const URL = "https://official-joke-api.appspot.com/random_joke"
     const fetchRandomJokes = async () => {
         const res = await fetch(URL);
-        // const data
+      console.log(res);
+      
     };
 
     useEffect(() => {
