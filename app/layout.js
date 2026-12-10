@@ -14,7 +14,7 @@ export const metadata = {
 
 
 const roboto = Roboto({
-    subsets: ["latin"],  //specific group of characters based on a language or script
+    subsets: ["latin"],  
     variable: "--font-roboto",
 });
 
